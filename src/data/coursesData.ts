@@ -1,16 +1,28 @@
-export const formation = [
+type statusFormationCourse = "Cursando" | "Finalizado";
+
+interface FormationCourse {
+  id: string;
+  title: string;
+  institution: string;
+  status: statusFormationCourse;
+  date: string;
+  img: string;
+  certificate: string;
+}
+
+export const formation: FormationCourse[] = [
   {
     id: "1001",
     title: "Análise e desenvolvimento de sistemas",
     institution: "Faculdade Anhanguera de Piracicaba",
-    status: "Cursando",
+    status: "Finalizado",
     date: "2026",
     img: "https://i.imgur.com/bcAUFI8.png",
     certificate: "",
   },
 ];
 
-export const courses = [
+export const courses: FormationCourse[] = [
   {
     id: "1",
     title: "Fullstack Pro",
