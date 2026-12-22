@@ -75,23 +75,28 @@ export const About = () => {
 
           <div className="wrap-about-btn-resume">
             <p>
-              Apaixonado por tecnologia e pela criação de soluções que realmente
-              fazem a diferença, venho me dedicando ao desenvolvimento web há
-              mais de um ano, com foco em{" "}
+              Apaixonado por tecnologia e pela criação de soluções que
+              realmente fazem a diferença, venho me dedicando ao desenvolvimento
+              web, com foco em{" "}
               <span className="about-text-Highlight-purple">
-                JavaScript, TypeScript, React, Node.js, Next.js, e banco de
+                JavaScript, TypeScript, React, Node.js, Next.js e bancos de
                 dados
               </span>
-              <span className="about-dot">. </span>
-              Atualmente, curso{" "}
+              <span className="about-dot">.</span> Sou formado em{" "}
               <span className="about-text-Highlight-pink">
                 Análise e Desenvolvimento de Sistemas
+              </span>{" "}
+              e busco continuar evoluindo como desenvolvedor Fullstack, unindo
+              boas práticas, performance e design funcional
+              <span className="about-dot">.</span> Também possuo experiência no
+              desenvolvimento mobile com{" "}
+              <span className="about-text-Highlight-purple">React Native</span>,
+              criando aplicações modernas com comunicação em tempo real,
+              integração com APIs e arquiteturas escaláveis. Atualmente, estou
+              ampliando meus conhecimentos em{" "}
+              <span className="about-text-Highlight-purple">
+                C#, Docker, AWS e automação com n8n
               </span>
-              , e meu objetivo é continuar evoluindo como desenvolvedor
-              fullstack, unindo boas práticas, performance e design funcional
-              <span className="about-dot">.</span> Também possuo experiência no desenvolvimento mobile com{" "}
-              <span className="about-text-Highlight-purple">React Native</span>{" "}
-              criando aplicações modernas com comunicação em tempo real, integração com APIs e arquiteturas escaláveis. Meu objetivo é continuar evoluindo como desenvolvedor, construindo soluções completas que integrem o melhor da web e do mobile
               <span className="about-dot">.</span>
             </p>
 
